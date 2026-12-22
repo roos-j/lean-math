@@ -42,5 +42,6 @@ completely finished. Details in `automation/instructions.md`.
 
 ## Git
 
-Do not commit unless the user asks. A commit message is one brief line starting with `[claude]` (or the agent's
+The coordinator makes one commit per finished paper (see `automation/instructions.md`); otherwise do not
+commit unless the user asks. Subagents never commit. A commit message is one brief line starting with `[claude]` (or the agent's
 name), with the agent as co-author. Never rewrite history.

@@ -32,7 +32,12 @@ and built in lean-math; `LeanMath.lean` imports it and BRS1 `mainthm`.
   dependency on lean-sparse (Prompt 5).
 * Keep the MS thesis (R) (Prompt 5).
 * Commits and pushes only as explicitly authorized (Prompt 6). The two authorizations given there (RSS commit in
-  lean-spherical, dependency update in lean-dfr) are used up. None is open in any repository.
+  lean-spherical, dependency update in lean-dfr) are used up.
+* Commits in lean-math (Prompt 11): the coordinator makes one commit whenever a paper is finished, after vetting and a
+  successful full build. It contains the paper's folder, its three records, the general files it needs that are not yet
+  committed, `LeanMath.lean` and these instructions; files of unfinished papers stay uncommitted. The seven papers
+  finished before this rule were committed retroactively, dated by the last entry of their ledgers. This does not cover
+  pushes or other repositories; subagents never commit.
 
 ## After lean-math
 
@@ -100,7 +105,7 @@ already formalized there.
   confirmed by the user). Propositions and lemmas stated in an introduction are not targets.
 * The survey (arXiv:2511.11283) is skipped.
 * A multi-part statement has one overview row per part.
-* Order: finished CDKR, R, GGPRY, DGR, BRS1, DR, GRSY1; running BRS2, AHR, GPRY; then GRSY2; GHLR late; the others as agents become free.
+* Order: finished CDKR, R, GGPRY, DGR, BRS1, DR, GRSY1, AHR; running BRS2, GPRY, GRSY2; GHLR late; the others as agents become free.
 * Paper code may be split into several files inside its folder, following `lean-spherical`. The DFR-specific
   directory rules that appear in the installed skill text do not apply here.
 
