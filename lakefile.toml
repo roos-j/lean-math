@@ -1,0 +1,23 @@
+name = "lean-math"
+version = "0.1.0"
+keywords = ["math"]
+defaultTargets = ["LeanMath"]
+
+[leanOptions]
+pp.unicode.fun = true # pretty-prints `fun a ↦ b`
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "lean_spherical"
+git = "https://github.com/roos-j/lean-spherical.git"
+rev = "93aca0ba6082a824ba4a41e77879356f31f9be00"
+
+[[require]]
+name = "lean-dfr"
+git = "https://github.com/roos-j/lean-dfr.git"
+rev = "9c908eccf750ca62f91e569bca707b4c1ed43f05"
+
+[[lean_lib]]
+name = "LeanMath"
