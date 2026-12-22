@@ -107,7 +107,7 @@ already formalized there.
   confirmed by the user). Propositions and lemmas stated in an introduction are not targets.
 * The survey (arXiv:2511.11283) is skipped.
 * A multi-part statement has one overview row per part.
-* Order: finished CDKR, R, GGPRY, DGR, BRS1, DR, GRSY1, AHR, GRSY2; running GPRY (thm:main1 proved, thm:main2 in progress), BRS3 (draft vetted, proving thm:A1 and thm:STendpt); BRS2 is proved except cor:BR (b) for $d\ge 3$, which needs Tao's bilinear theorem and comes last; GHLR in planning (draft statements, check of the repair); the others as agents become free.
+* Order: finished CDKR, R, GGPRY, DGR, BRS1, DR, GRSY1, AHR, GRSY2, GPRY; running BRS3 (draft vetted, proving thm:A1 and thm:STendpt); BRS2 is proved except cor:BR (b) for $d\ge 3$, which needs Tao's bilinear theorem and comes last; GHLR running (draft and repair vetted; `1602thm1.3` for $p\ne 2$ needs Bateman's single annulus estimate with truncations, which comes last); GORYZ in planning (draft statements, needed decoupling inputs).
 * Paper code may be split into several files inside its folder, following `lean-spherical`. The DFR-specific
   directory rules that appear in the installed skill text do not apply here.
 

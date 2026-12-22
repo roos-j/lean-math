@@ -15,7 +15,8 @@ public import LeanMath.Auto.GRSY2.QuantSIO
 # GRSY2: the theorems of the introduction (arXiv:1906.05997)
 
 S. Guo, J. Roos, A. Seeger, P.-L. Yung,
-*Maximal functions associated to a family of variable non-flat homogeneous curves*.
+*Maximal functions associated with families of homogeneous curves:
+L^p bounds for p ≤ 2*.
 
 Conventions: `U` is a nonempty subset of `(0, ∞)`; `b > 1`, `c₊, c₋ ≠ 0`, and the constants may
 depend on them; `sup_{δ > 0} 𝒦_p(U, δ)` is taken over `0 < δ < 1`.

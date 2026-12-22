@@ -17,6 +17,7 @@ public import LeanMath.Auto.DR.Introduction
 public import LeanMath.Auto.GRSY1.Introduction
 public import LeanMath.Auto.AHR.Introduction
 public import LeanMath.Auto.GRSY2.Introduction
+public import LeanMath.Auto.GPRY.Introduction
 
 /-!
 # LeanMath
@@ -32,5 +33,7 @@ for arXiv:1704.01546, `Auto.DGR.main_result`; for arXiv:1812.11701,
 `Auto.DR.thm_main`, `Auto.DR.thm_main_fails` and `Auto.DR.thm_cond`; for arXiv:1902.00096,
 `Auto.GRSY1.hil_max`; for arXiv:1911.03006, `Auto.AHR.mainresult` and
 `Auto.AHR.corollary_weighted`; for arXiv:1906.05997, `Auto.GRSY2.pmaxthm_*`,
-`Auto.GRSY2.psensitivethmH_*` and `Auto.GRSY2.logsthm`.
+`Auto.GRSY2.psensitivethmH_*` and `Auto.GRSY2.logsthm`; for arXiv:1605.05812,
+`Auto.GPRY.thm_main1_x`, `Auto.GPRY.thm_main1_y`, `Auto.GPRY.thm_main2_x` and
+`Auto.GPRY.thm_main2_y`.
 -/

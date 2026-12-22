@@ -11,7 +11,8 @@ public import LeanMath.Auto.GRSY1.Definitions
 # Definitions for arXiv:1906.05997
 
 S. Guo, J. Roos, A. Seeger, P.-L. Yung,
-*Maximal functions associated to a family of variable non-flat homogeneous curves*.
+*Maximal functions associated with families of homogeneous curves:
+L^p bounds for p ≤ 2*.
 
 The maximal function `ℳ^U`, the covering numbers, `𝒦_p(U, δ)`, the critical exponent
 `p_cr(U)` and the weights `ϑ_{p,ℓ}`, followed by the basic facts: the covering numbers are
