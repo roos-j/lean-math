@@ -13,6 +13,7 @@ public import LeanMath.Auto.BRS1.FourierMultipliers
 public import LeanMath.Auto.R.Introduction
 public import LeanMath.Auto.GGPRY.Introduction
 public import LeanMath.Auto.DGR.Introduction
+public import LeanMath.Auto.DR.Introduction
 
 /-!
 # LeanMath
@@ -27,5 +28,7 @@ for arXiv:2009.00227, `Auto.mainthm`,
 `Auto.BRS1.mainthm_cor`, `Auto.BRS1.necessary_weak_restricted`, `Auto.BRS1.necessary_singleScale`,
 `Auto.BRS1.maxfct_type_of_sparse`, `Auto.BRS1.maxfct_sparse_of_interior`,
 `Auto.BRS1.multiplier_sparse_selfImproving` and
-`Auto.BRS1.multiplier_sparse_of_differences`.
+`Auto.BRS1.multiplier_sparse_of_differences`;
+for arXiv:1812.11701, `Auto.DR.thm_main`,
+`Auto.DR.thm_main_fails` and `Auto.DR.thm_cond`.
 -/
