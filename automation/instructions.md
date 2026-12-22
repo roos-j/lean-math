@@ -33,6 +33,8 @@ and built in lean-math; `LeanMath.lean` imports it and BRS1 `mainthm`.
 * Keep the MS thesis (R) (Prompt 5).
 * Commits and pushes only as explicitly authorized (Prompt 6). The two authorizations given there (RSS commit in
   lean-spherical, dependency update in lean-dfr) are used up.
+* BRS3 (Prompt 13): Theorem 1.2 of the Beltran-Roos-Seeger note on endpoint Bochner-Riesz estimates (thm:Taovariant in the
+  source) is proved as a prerequisite inside the BRS3 folder. The note is not a target of its own.
 * Commits in lean-math (Prompt 11): the coordinator makes one commit whenever a paper is finished, after vetting and a
   successful full build. It contains the paper's folder, its three records, the general files it needs that are not yet
   committed, `LeanMath.lean` and these instructions; files of unfinished papers stay uncommitted. The seven papers
@@ -105,7 +107,7 @@ already formalized there.
   confirmed by the user). Propositions and lemmas stated in an introduction are not targets.
 * The survey (arXiv:2511.11283) is skipped.
 * A multi-part statement has one overview row per part.
-* Order: finished CDKR, R, GGPRY, DGR, BRS1, DR, GRSY1, AHR; running BRS2, GPRY, GRSY2; GHLR late; the others as agents become free.
+* Order: finished CDKR, R, GGPRY, DGR, BRS1, DR, GRSY1, AHR, GRSY2; running GPRY (thm:main1 proved, thm:main2 in progress), BRS3 (draft vetted, proving thm:A1 and thm:STendpt); BRS2 is proved except cor:BR (b) for $d\ge 3$, which needs Tao's bilinear theorem and comes last; GHLR in planning (draft statements, check of the repair); the others as agents become free.
 * Paper code may be split into several files inside its folder, following `lean-spherical`. The DFR-specific
   directory rules that appear in the installed skill text do not apply here.
 

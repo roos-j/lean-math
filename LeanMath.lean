@@ -16,6 +16,7 @@ public import LeanMath.Auto.DGR.Introduction
 public import LeanMath.Auto.DR.Introduction
 public import LeanMath.Auto.GRSY1.Introduction
 public import LeanMath.Auto.AHR.Introduction
+public import LeanMath.Auto.GRSY2.Introduction
 
 /-!
 # LeanMath
@@ -30,5 +31,6 @@ Root module of the project: it imports the main results, paper by paper. So far 
 for arXiv:1704.01546, `Auto.DGR.main_result`; for arXiv:1812.11701,
 `Auto.DR.thm_main`, `Auto.DR.thm_main_fails` and `Auto.DR.thm_cond`; for arXiv:1902.00096,
 `Auto.GRSY1.hil_max`; for arXiv:1911.03006, `Auto.AHR.mainresult` and
-`Auto.AHR.corollary_weighted`.
+`Auto.AHR.corollary_weighted`; for arXiv:1906.05997, `Auto.GRSY2.pmaxthm_*`,
+`Auto.GRSY2.psensitivethmH_*` and `Auto.GRSY2.logsthm`.
 -/
