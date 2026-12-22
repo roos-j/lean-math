@@ -8,6 +8,7 @@ module
 public import LeanMath.Auto.CDKR.Introduction
 public import LeanMath.Auto.R.Introduction
 public import LeanMath.Auto.GGPRY.Introduction
+public import LeanMath.Auto.DGR.Introduction
 
 /-!
 # LeanMath
@@ -16,5 +17,6 @@ Root module of the project: it imports the main results, paper by paper. So far 
 `Auto.CDKR.thm_main` (arXiv:2011.06370);
 `Auto.R.thm_main` (arXiv:2412.12172);
 `Auto.GGPRY.thm_equiv` and
-`Auto.GGPRY.thm_main` (arXiv:1906.05877).
+`Auto.GGPRY.thm_main` (arXiv:1906.05877);
+`Auto.DGR.main_result` (arXiv:1704.01546).
 -/
