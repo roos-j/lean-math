@@ -19,5 +19,10 @@ name = "lean-dfr"
 git = "https://github.com/roos-j/lean-dfr.git"
 rev = "9c908eccf750ca62f91e569bca707b4c1ed43f05"
 
+[[require]]
+name = "CarlesonLT"
+git = "https://github.com/roos-j/lean-lt-carleson.git"
+rev = "9e31520228893dbca7d9adbb7f3fb06251925413"
+
 [[lean_lib]]
 name = "LeanMath"
