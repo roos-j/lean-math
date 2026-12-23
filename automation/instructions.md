@@ -33,13 +33,24 @@ and built in lean-math; `LeanMath.lean` imports it and BRS1 `mainthm`.
 * Keep the MS thesis (R) (Prompt 5).
 * Commits and pushes only as explicitly authorized (Prompt 6). The two authorizations given there (RSS commit in
   lean-spherical, dependency update in lean-dfr) are used up.
+* GORYZ (Prompts 14, 15): the Demeter-Guo-Shi decoupling theorem (upper bound in case (1) of thm:classification+exponents)
+  must be proved, in its own files `DGS1.lean`, `DGS2.lean`, ... inside `LeanMath/Auto/GORYZ/` (no separate folder), records
+  `automation/{Instructions,Status,ErrorReport}_dgs.md`. It is committed together with GORYZ.
+* GHLR (Prompt 16): Bateman's single annulus estimate (truncated version, ledger X1) must be proved, in its own files
+  `Bateman1.lean`, `Bateman2.lean`, ... inside `LeanMath/Auto/GHLR/`, records
+  `automation/{Instructions,Status,ErrorReport}_bateman.md`. It is committed together with GHLR.
+* BRS2 (Prompt 17): Tao's bilinear theorem for paraboloids/elliptic surfaces (cor:BR (b), $d\ge 3$; ledger B6-B8) is
+  proved in its own files `Tao1.lean`, `Tao2.lean`, ... inside `LeanMath/Auto/BRS2/`, records
+  `automation/{Instructions,Status,ErrorReport}_tao.md`. Planning starts after the Bateman and DGS plans are vetted.
+  It is committed together with BRS2.
 * BRS3 (Prompt 13): Theorem 1.2 of the Beltran-Roos-Seeger note on endpoint Bochner-Riesz estimates (thm:Taovariant in the
   source) is proved as a prerequisite inside the BRS3 folder. The note is not a target of its own.
 * Commits in lean-math (Prompt 11): the coordinator makes one commit whenever a paper is finished, after vetting and a
   successful full build. It contains the paper's folder, its three records, the general files it needs that are not yet
   committed, `LeanMath.lean` and these instructions; files of unfinished papers stay uncommitted. The seven papers
-  finished before this rule were committed retroactively, dated by the last entry of their ledgers. This does not cover
-  pushes or other repositories; subagents never commit.
+  finished before this rule were committed retroactively, dated by the last entry of their ledgers. Every such commit is
+  pushed right away to the GitHub repository `roos-j/lean-math` (Prompt 18; it is public, confirmed by the user). This does not cover other
+  repositories; subagents never commit or push.
 
 ## After lean-math
 
@@ -107,7 +118,8 @@ already formalized there.
   confirmed by the user). Propositions and lemmas stated in an introduction are not targets.
 * The survey (arXiv:2511.11283) is skipped.
 * A multi-part statement has one overview row per part.
-* Order: finished CDKR, R, GGPRY, DGR, BRS1, DR, GRSY1, AHR, GRSY2, GPRY; running BRS3 (draft vetted, proving thm:A1 and thm:STendpt); BRS2 is proved except cor:BR (b) for $d\ge 3$, which needs Tao's bilinear theorem and comes last; GHLR running (draft and repair vetted; `1602thm1.3` for $p\ne 2$ needs Bateman's single annulus estimate with truncations, which comes last); GORYZ in planning (draft statements, needed decoupling inputs).
+* BRS3, Bateman and Tao are running in Lean (at most three Lean agents).
+* Order: finished CDKR, R, GGPRY, DGR, BRS1, DR, GRSY1, AHR, GRSY2, GPRY, GORYZ (with the Demeter-Guo-Shi theorem); running BRS3 (draft vetted; thm:A1 and thm:STendpt proved and checked; paper versions of thm:blackbox-sparse for general p_circ and of the note's Theorem 1.2 vetted, Lean running, then thm:blackboxvariant and thm:new-sparse-bound-2D); BRS2 is proved except cor:BR (b) for $d\ge 3$, which needs Tao's bilinear theorem (`Tao1.lean` etc., Prompt 17; plan vetted, Lean running); GHLR running (draft and repair vetted; thm:mainHT, coro-max-one, thm:mainmax (1) and (2), thm:HTsingleannMeas and the polynomial Carleson theorem proved and checked; `1602thm1.3` for $p\ne 2$ is reduced to `Auto.GHLR.LineSAE p` (`single_annulus_poly_of_line`, checked), which follows from Bateman's single annulus estimate with truncations, to be proved in `Bateman1.lean` etc. (Prompt 16), plan vetted, Lean running).
 * Paper code may be split into several files inside its folder, following `lean-spherical`. The DFR-specific
   directory rules that appear in the installed skill text do not apply here.
 

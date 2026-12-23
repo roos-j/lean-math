@@ -18,6 +18,9 @@ public import LeanMath.Auto.GRSY1.Introduction
 public import LeanMath.Auto.AHR.Introduction
 public import LeanMath.Auto.GRSY2.Introduction
 public import LeanMath.Auto.GPRY.Introduction
+public import LeanMath.Auto.GORYZ.Introduction
+public import LeanMath.Auto.GORYZ.DGS8
+public import LeanMath.Auto.GORYZ.Quadric6
 
 /-!
 # LeanMath
@@ -35,5 +38,8 @@ for arXiv:1704.01546, `Auto.DGR.main_result`; for arXiv:1812.11701,
 `Auto.AHR.corollary_weighted`; for arXiv:1906.05997, `Auto.GRSY2.pmaxthm_*`,
 `Auto.GRSY2.psensitivethmH_*` and `Auto.GRSY2.logsthm`; for arXiv:1605.05812,
 `Auto.GPRY.thm_main1_x`, `Auto.GPRY.thm_main1_y`, `Auto.GPRY.thm_main2_x` and
-`Auto.GPRY.thm_main2_y`.
+`Auto.GPRY.thm_main2_y`; for arXiv:1912.03995, `Auto.GORYZ.thm_main`,
+`Auto.GORYZ.thm_classification`, `Auto.GORYZ.thm_exponent_nonDeg` (by the Demeter-Guo-Shi theorem,
+`Auto.GORYZ.thm_dgs`, arXiv:1609.04107), `Auto.GORYZ.thm_exponent_common` and
+`Auto.GORYZ.thm_exponent_square`.
 -/
