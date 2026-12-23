@@ -118,8 +118,8 @@ already formalized there.
   confirmed by the user). Propositions and lemmas stated in an introduction are not targets.
 * The survey (arXiv:2511.11283) is skipped.
 * A multi-part statement has one overview row per part.
-* BRS3 and Tao are running in Lean (at most three Lean agents).
-* Order: finished CDKR, R, GGPRY, DGR, BRS1, DR, GRSY1, AHR, GRSY2, GPRY, GORYZ (with the Demeter-Guo-Shi theorem), GHLR (with Bateman's single annulus estimate); running BRS3 (draft vetted; thm:A1 and thm:STendpt proved and checked; paper versions of thm:blackbox-sparse for general p_circ and of the note's Theorem 1.2 vetted, Lean running, then thm:blackboxvariant and thm:new-sparse-bound-2D); BRS2 is proved except cor:BR (b) for $d\ge 3$, which needs Tao's bilinear theorem (`Tao1.lean` etc., Prompt 17; plan vetted, Lean running).
+* Tao is running in Lean (at most three Lean agents).
+* Order: finished CDKR, R, GGPRY, DGR, BRS1, DR, GRSY1, AHR, GRSY2, GPRY, GORYZ (with the Demeter-Guo-Shi theorem), GHLR (with Bateman's single annulus estimate), BRS3; running BRS2, which is proved except cor:BR (b) for $d\ge 3$, which needs Tao's bilinear theorem (`Tao1.lean` etc., Prompt 17; plan vetted, Lean running).
 * Paper code may be split into several files inside its folder, following `lean-spherical`. The DFR-specific
   directory rules that appear in the installed skill text do not apply here.
 

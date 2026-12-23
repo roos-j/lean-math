@@ -23,6 +23,7 @@ public import LeanMath.Auto.GORYZ.DGS8
 public import LeanMath.Auto.GORYZ.Quadric6
 public import LeanMath.Auto.GHLR.Lipschitz
 public import LeanMath.Auto.GHLR.Bateman14
+public import LeanMath.Auto.BRS3.Introduction
 
 /-!
 # LeanMath
@@ -47,5 +48,6 @@ for arXiv:1704.01546, `Auto.DGR.main_result`; for arXiv:1812.11701,
 `Auto.GHLR.mainmax_lipschitz`, `Auto.GHLR.mainHT`, `Auto.GHLR.coro_max_one`,
 `Auto.GHLR.single_annulus_measurable`, `Auto.GHLR.single_annulus_poly` (by a truncated form of Bateman's
 single annulus estimate, `Auto.GHLR.single_annulus_truncated`, arXiv:1109.6395) and
-`Auto.GHLR.poly_carleson`.
+`Auto.GHLR.poly_carleson`; for arXiv:2309.13487, `Auto.BRS3.thm_A1`,
+`Auto.BRS3.new_sparse_bound_2D`, `Auto.BRS3.blackboxvariant` and `Auto.BRS3.STendpt`.
 -/
