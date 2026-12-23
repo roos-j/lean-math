@@ -25,6 +25,22 @@ public import LeanMath.Auto.GHLR.Lipschitz
 public import LeanMath.Auto.GHLR.Bateman14
 public import LeanMath.Auto.BRS3.Introduction
 public import LeanMath.Auto.BRS2.Introduction
+public import LeanMath.Auto.CalderonZygmund
+public import LeanMath.Auto.CarlesonSjolinL4
+public import LeanMath.Auto.FeffermanSteinInequality
+public import LeanMath.Auto.HardyLittlewoodMaximal
+public import LeanMath.Auto.JonesSeegerWrightJumpInequality
+public import LeanMath.Auto.KhintchineInequality
+public import LeanMath.Auto.LepingleInequality
+public import LeanMath.Auto.LittlewoodPaleyInequality
+public import LeanMath.Auto.MarcinkiewiczInterpolation
+public import LeanMath.Auto.MultilinearKakeya
+public import LeanMath.Auto.MultilinearRestriction
+public import LeanMath.Auto.MultilinearRestriction2
+public import LeanMath.Auto.OscillatoryIntegralEstimates
+public import LeanMath.Auto.RestrictedTypeInterpolation
+public import LeanMath.Auto.SeegerLocalizedMultipliers
+public import LeanMath.Auto.VectorValuedCalderonZygmund
 
 /-!
 # LeanMath
@@ -55,4 +71,11 @@ for arXiv:2212.12437, `Auto.BRS2.qle2`, `Auto.BRS2.qge2`, `Auto.BRS2.multq_gt_tw
 `Auto.BRS2.studia_estimate`, `Auto.BRS2.generalBesov`, `Auto.BRS2.studiaradial`, `Auto.BRS2.oscmult`,
 `Auto.BRS2.miyachi`, `Auto.BRS2.cor_BR_a` and `Auto.BRS2.cor_BR_b` (by Tao's bilinear theorem,
 `Auto.BRS2.Tao.bilinear_global`).
+
+It also imports general-purpose files, one namespace `Auto.<FileName>` each (`MultilinearRestriction2` shares
+`Auto.MultilinearRestriction`): Marcinkiewicz and restricted-type interpolation, Hardy-Littlewood
+and Fefferman-Stein maximal inequalities, scalar and vector-valued Calderon-Zygmund theory, Khintchine,
+Lepingle, Littlewood-Paley and Jones-Seeger-Wright inequalities, Seeger's localized multiplier theorem,
+oscillatory integral estimates, a Carleson-Sjolin `L^4` estimate (`CarlesonSjolinL4`), and multilinear
+Kakeya and restriction.
 -/

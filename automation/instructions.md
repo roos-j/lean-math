@@ -134,3 +134,12 @@ already formalized there.
 lake exe cache get
 lake build
 ```
+
+## General files moved from lean-variationalsw (2026-12-23T02:14:26-05:00)
+
+User decision (Prompt 21): general-purpose dependencies of lean-variationalsw move to lean-math, and lean-variationalsw
+requires lean-math. Stage 1 (lean-math side) copies them into `LeanMath/Auto/`, statements unchanged, each in the namespace
+`Auto.<FileName>` (`MultilinearRestriction2` shares `Auto.MultilinearRestriction`); the `CarlesonSjolin` file of
+lean-variationalsw is `CarlesonSjolinL4.lean` here, and its
+`SteinInterpolation` is not copied, since it was itself a copy of `LeanSpherical.Auto.SteinInterpolation`, which is used here. `EllipticPhases`, `DecouplingSupport`, `Decoupling` follow when finished
+(stage 2, with the deletion of the copies and the lakefile requirement on the other side).
