@@ -24,6 +24,7 @@ public import LeanMath.Auto.GORYZ.Quadric6
 public import LeanMath.Auto.GHLR.Lipschitz
 public import LeanMath.Auto.GHLR.Bateman14
 public import LeanMath.Auto.BRS3.Introduction
+public import LeanMath.Auto.BRS2.Introduction
 
 /-!
 # LeanMath
@@ -49,5 +50,9 @@ for arXiv:1704.01546, `Auto.DGR.main_result`; for arXiv:1812.11701,
 `Auto.GHLR.single_annulus_measurable`, `Auto.GHLR.single_annulus_poly` (by a truncated form of Bateman's
 single annulus estimate, `Auto.GHLR.single_annulus_truncated`, arXiv:1109.6395) and
 `Auto.GHLR.poly_carleson`; for arXiv:2309.13487, `Auto.BRS3.thm_A1`,
-`Auto.BRS3.new_sparse_bound_2D`, `Auto.BRS3.blackboxvariant` and `Auto.BRS3.STendpt`.
+`Auto.BRS3.new_sparse_bound_2D`, `Auto.BRS3.blackboxvariant` and `Auto.BRS3.STendpt`;
+for arXiv:2212.12437, `Auto.BRS2.qle2`, `Auto.BRS2.qge2`, `Auto.BRS2.multq_gt_two`,
+`Auto.BRS2.studia_estimate`, `Auto.BRS2.generalBesov`, `Auto.BRS2.studiaradial`, `Auto.BRS2.oscmult`,
+`Auto.BRS2.miyachi`, `Auto.BRS2.cor_BR_a` and `Auto.BRS2.cor_BR_b` (by Tao's bilinear theorem,
+`Auto.BRS2.Tao.bilinear_global`).
 -/
