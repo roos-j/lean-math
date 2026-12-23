@@ -143,3 +143,8 @@ requires lean-math. Stage 1 (lean-math side) copies them into `LeanMath/Auto/`, 
 lean-variationalsw is `CarlesonSjolinL4.lean` here, and its
 `SteinInterpolation` is not copied, since it was itself a copy of `LeanSpherical.Auto.SteinInterpolation`, which is used here. `EllipticPhases`, `DecouplingSupport`, `Decoupling` follow when finished
 (stage 2, with the deletion of the copies and the lakefile requirement on the other side).
+
+Stage 1b (2026-12-23T03:27:10-05:00): `EllipticPhases`, `DecouplingSupport` (here `EllipticDecouplingSupport`, namespace
+`Auto.EllipticDecouplingSupport`) and `Decoupling` (here `EllipticDecoupling`, namespace `Auto.EllipticDecoupling`;
+`LeanMath/Auto/Decoupling.lean` is a different file) are copied. `IsEllipticPhase` moved from `Auto` to
+`Auto.EllipticPhases`. Statements unchanged.

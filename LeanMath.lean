@@ -27,6 +27,9 @@ public import LeanMath.Auto.BRS3.Introduction
 public import LeanMath.Auto.BRS2.Introduction
 public import LeanMath.Auto.CalderonZygmund
 public import LeanMath.Auto.CarlesonSjolinL4
+public import LeanMath.Auto.EllipticDecoupling
+public import LeanMath.Auto.EllipticDecouplingSupport
+public import LeanMath.Auto.EllipticPhases
 public import LeanMath.Auto.FeffermanSteinInequality
 public import LeanMath.Auto.HardyLittlewoodMaximal
 public import LeanMath.Auto.JonesSeegerWrightJumpInequality
@@ -76,6 +79,7 @@ It also imports general-purpose files, one namespace `Auto.<FileName>` each (`Mu
 `Auto.MultilinearRestriction`): Marcinkiewicz and restricted-type interpolation, Hardy-Littlewood
 and Fefferman-Stein maximal inequalities, scalar and vector-valued Calderon-Zygmund theory, Khintchine,
 Lepingle, Littlewood-Paley and Jones-Seeger-Wright inequalities, Seeger's localized multiplier theorem,
-oscillatory integral estimates, a Carleson-Sjolin `L^4` estimate (`CarlesonSjolinL4`), and multilinear
-Kakeya and restriction.
+oscillatory integral estimates, a Carleson-Sjolin `L^4` estimate (`CarlesonSjolinL4`), multilinear
+Kakeya and restriction, elliptic phase functions (`EllipticPhases`), and `l^p` decoupling for elliptic
+hypersurfaces (`EllipticDecoupling`, with `EllipticDecouplingSupport`).
 -/
