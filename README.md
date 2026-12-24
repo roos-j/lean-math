@@ -2,20 +2,20 @@
 
 Completed formalizations with machine-generated Lean statements (Dec 22, 2026):
 
-* Endpoint sparse domination for classes of multiplier transformations: [Beltran-Roos-Seeger](https://arxiv.org/abs/2212.12437)
-* Bochner-Riesz means at the critical index: [Beltran-Roos-Seeger](https://arxiv.org/abs/2309.13487)
-* Maximal operators and Hilbert transforms along variable curves: [Guo-Hickman-Lie-Roos](https://arxiv.org/abs/1610.05203)
-* Decoupling for two quadratic forms in three variables: [Guo-Oh-Roos-Yung-Zorin-Kranich](https://arxiv.org/abs/1912.03995)
-* Polynomial Carleson operators along monomial curves: [Guo-Pierce-Roos-Yung](https://arxiv.org/abs/1605.05812)
-* Maximal functions for families of homogeneous curves, $`p\le 2`$: [Guo-Roos-Seeger-Yung](https://arxiv.org/abs/1906.05997)
-* Sparse bounds for discrete singular Radon transforms: [Anderson-Hu-Roos](https://arxiv.org/abs/1911.03006)
-* Maximal function for families of Hilbert transforms along homogeneous curves: [Guo-Roos-Seeger-Yung](https://arxiv.org/abs/1902.00096)
-* Averages of simplex Hilbert transforms: [Durcik-Roos](https://arxiv.org/abs/1812.11701)
-* Multi-scale sparse domination: [Beltran-Roos-Seeger](https://arxiv.org/abs/2009.00227)
-* Polynomial Roth theorem on the real line: [Durcik-Guo-Roos](https://arxiv.org/abs/1704.01546)
-* From counting to square functions and decoupling: [Gressman-Guo-Pierce-Roos-Yung](https://arxiv.org/abs/1906.05877)
-* Inner-outer factorization of analytic matrix-valued functions: [Roos](https://arxiv.org/abs/2412.12172)
-* Pointwise convergence of continuous-time double ergodic averages: [Christ-Durcik-Kovač-Roos](https://arxiv.org/abs/2011.06370)
+* Endpoint sparse domination for classes of multiplier transformations: [BRS '22](https://arxiv.org/abs/2212.12437)
+* Bochner-Riesz means at the critical index: [BRS '23](https://arxiv.org/abs/2309.13487)
+* Maximal operators and Hilbert transforms along variable curves: [GHLR '16](https://arxiv.org/abs/1610.05203)
+* Decoupling for two quadratic forms in three variables: [GORYZ '19](https://arxiv.org/abs/1912.03995)
+* Polynomial Carleson operators along monomial curves: [GPRY '16](https://arxiv.org/abs/1605.05812)
+* Maximal functions for families of homogeneous curves, $`p\le 2`$: [GRSY '19b](https://arxiv.org/abs/1906.05997)
+* Sparse bounds for discrete singular Radon transforms: [AHR '19](https://arxiv.org/abs/1911.03006)
+* Maximal function for families of Hilbert transforms along homogeneous curves: [GRSY '19a](https://arxiv.org/abs/1902.00096)
+* Averages of simplex Hilbert transforms: [DR '18](https://arxiv.org/abs/1812.11701)
+* Multi-scale sparse domination: [BRS '20](https://arxiv.org/abs/2009.00227)
+* Polynomial Roth theorem on the real line: [DGR '17](https://arxiv.org/abs/1704.01546)
+* From counting to square functions and decoupling: [GGPRY '19](https://arxiv.org/abs/1906.05877)
+* Inner-outer factorization of analytic matrix-valued functions: [arXiv:2412.12172](https://arxiv.org/abs/2412.12172)
+* Pointwise convergence of continuous-time double ergodic averages: [CDKR '20](https://arxiv.org/abs/2011.06370)
 
 ### Autoformalization
 
